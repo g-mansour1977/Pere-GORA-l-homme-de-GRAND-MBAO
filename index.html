@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Médias – Gora FALL | PEJS</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Réserve couleurs PEJS -->
+  <style>
+    :root {
+      --couleur-principale: #1f2937; /* À remplacer plus tard */
+      --couleur-secondaire: #e5e7eb;
+      --couleur-accent: #9ca3af;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f9fafb;
+      color: #111827;
+    }
+
+    header {
+      background: var(--couleur-principale);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    header p {
+      margin-top: 8px;
+      font-size: 16px;
+      opacity: 0.9;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      border-left: 5px solid var(--couleur-principale);
+      padding-left: 12px;
+      margin-bottom: 20px;
+      font-size: 22px;
+    }
+
+    .videos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .video-box {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      overflow: hidden;
+    }
+
+    .video-container {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+    }
+
+    .video-container iframe {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .video-title {
+      padding: 12px;
+      font-size: 15px;
+      font-weight: bold;
+    }
+
+    footer {
+      background: var(--couleur-principale);
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Médias – Gora FALL</h1>
+  <p>Parti pour l’Équité et la Justice Sociale (PEJS)</p>
+</header>
+
+<main>
+
+  <section>
+    <h2>🎥 Discours & Interventions</h2>
+
+    <div class="videos">
+
+      <!-- Vidéo 1 -->
+      <div class="video-box">
+        <div class="video-container">
+          <iframe src="https://www.youtube.com/embed/ID_VIDEO_1" allowfullscreen></iframe>
+        </div>
+        <div class="video-title">
+          Gora FALL – Intervention politique (PEJS)
+        </div>
+      </div>
+
+      <!-- Vidéo 2 -->
+      <div class="video-box">
+        <div class="video-container">
+          <iframe src="https://www.youtube.com/embed/ID_VIDEO_2" allowfullscreen></iframe>
+        </div>
+        <div class="video-title">
+          Gora FALL – Justice sociale et équité
+        </div>
+      </div>
+
+      <!-- Ajouter d'autres vidéos ici -->
+
+    </div>
+  </section>
+
+  <section>
+    <h2>📢 Communiqués & Messages</h2>
+    <p>
+      Cette section accueillera prochainement les messages officiels,
+      communiqués politiques et prises de position du PEJS.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  © 2026 – Gora FALL | PEJS – Tous droits réservés
+</footer>
+
+</body>
+</html>
